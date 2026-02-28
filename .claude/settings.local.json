@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(export PATH=\"/Users/keyna/.bun/bin:$PATH\")",
+      "Bash(bun run build)",
+      "Bash(brew --version)",
+      "Bash(/opt/homebrew/bin/brew --version)",
+      "Bash(/usr/local/bin/brew --version)",
+      "Bash(bun upgrade)",
+      "Bash(bun add -D @cloudflare/next-on-pages wrangler)",
+      "Bash(bun remove @cloudflare/next-on-pages)",
+      "Bash(bun add -D @opennextjs/cloudflare)",
+      "Bash(bun run build:cf)",
+      "Bash(source ~/.bashrc)",
+      "Bash(bun --version)",
+      "Bash(export BUN_INSTALL=\"$HOME/.bun\")",
+      "Bash(export PATH=\"$BUN_INSTALL/bin:$PATH\")",
+      "Bash(bunx wrangler --version)",
+      "Bash(bunx wrangler whoami)",
+      "Bash(bunx wrangler deploy --dry-run)",
+      "Bash(bunx wrangler deploy)",
+      "Bash(yes)",
+      "Bash(export PATH=\"/usr/bin:/bin:$BUN_INSTALL/bin:$PATH\")",
+      "Bash(printf 'y\\\\ny\\\\n')",
+      "Bash(echo $PATH)",
+      "Bash(/Users/keyna/.bun/bin/bunx wrangler deploy)",
+      "Bash(/Users/keyna/.bun/bin/bunx wrangler deploy --help)",
+      "Bash(CI=true /Users/keyna/.bun/bin/bunx wrangler deploy)"
+    ]
+  }
+}
